@@ -1,5 +1,6 @@
 package com.arun.BankingManagement.model;
 
-public class Role {
-
+public enum Role {
+    USER,
+    ADMIN
 }
